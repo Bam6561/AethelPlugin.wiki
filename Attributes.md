@@ -6,7 +6,7 @@
 <details open>
   <summary><b> Table of Contents </b></summary>
   <ol>
-    <li><a href="#attributes"> Commands </a></li>
+    <li><a href="#attributes"> Attributes </a></li>
     <li><a href="#contributing"> Contributing </a></li>
   </ol>
 </details>
