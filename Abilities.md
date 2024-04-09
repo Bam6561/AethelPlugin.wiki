@@ -13,9 +13,9 @@
 
 <!-- ATTRIBUTES -->
 ## Abilities
-Abilities are obtained from wearing equipment. There are two types of abilities: Passive and Active.
+Abilities are obtained from wearing equipment.
 
-Passive abilities are automatically enabled, while active abilities must be bound through the character sheet menu settings first before being able to be used. To activate an active ability, select the hot bar slot the ability slot is bound to and crouch.
+Passive abilities are automatically enabled.
 
 | Passive Trigger Types | Description |
 |:----------------------|:------------|
@@ -30,6 +30,8 @@ Passive abilities are automatically enabled, while active abilities must be boun
 | Chain Damage | Deals chain damage. | Spark: Attacks chain to entities with soaked status. |
 | Stack Instance | Applies stacks of Statuses. | Bleed, Brittle, Electrocute, Fracture, Soaked, Vulnerable |
 | Potion Effect | Applies potion effects. | |
+
+Active abilities must be bound through the character sheet menu settings first before being able to be used. To activate an active ability, select the hot bar slot the ability slot is bound to and crouch.
 
 | Active Abilities | Description | Sub Types |
 |:-----------------|:------------|:----------|
