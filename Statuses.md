@@ -13,7 +13,7 @@
 
 <!-- STATUSES -->
 ## Statuses
-Statuses are like potion effects, except that statuses are measured in stacks that have individual durations. There are two types of statuses: cumulative and highest instance.
+Statuses are like potion effects, except that statuses are measured in stacks that have individual durations.
 
 Cumulative: Stacks are represented together.
 | Cumulative Status | Description |
