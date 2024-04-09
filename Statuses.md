@@ -33,7 +33,7 @@ Highest Instance: Stacks are represented by their highest stack application.
 ## Contributing
 1. Add the [enumeration](https://github.com/Bam6561/AethelPlugin/blob/main/src/main/java/me/dannynguyen/aethel/enums/rpg/StatusType.java).
 
-2. Implement the attribute's functionality.
+2. Implement the status's functionality.
 
 3. Document the details.
 > * Add the new entry to this wiki page.
