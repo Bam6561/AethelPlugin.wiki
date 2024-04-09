@@ -58,4 +58,4 @@ Passive abilities are automatically enabled, while active abilities must be boun
 
 <p align="right"><a href="#top"> Back to Top </a></p>
 
-<p align="center"><a href="https://github.com/Bam6561/AethelDataPackS3.5/wiki/"> Home </a></p>
+<p align="center"><a href="https://github.com/Bam6561/AethelPlugin/wiki/"> Home </a></p>
