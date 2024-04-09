@@ -23,7 +23,7 @@
 | [/forge](https://youtu.be/ADSinJHZ0NY) | /f | Create and modify Forge recipes. | "": craft recipes - "edit", "e": modify recipes - "reload", "r": reloads recipe registry |
 | [/itemeditor](https://youtu.be/awlFoeD5ckg) | /iedit, /ie | Modifies item properties. | "": opens main menu |
 | [/ping](https://youtu.be/ixwROyI6ygo) | /p | Responds with player's ping. | "": Returns server latency. |
-| [/playerstat](https://youtu.be/a3WfskhT3sE) | /stat, /ps | Views a player's statistics. | "": opens main menu - "past", "p": view past shared stats |
+| [/playerstat](https://youtu.be/a3WfskhT3sE) | /stat, /ps | Views a player's statistics. | "": opens main menu - "<playerName>": opens a stat menu belonging to the player - "past", "p": view past shared stats |
 | [/showitem](https://youtu.be/a3WfskhT3sE) | /show, /si | Shows an item to global chat. | "": broadcast item in main hand - "past", "p": view past shown items |
 | [/status](https://youtu.be/ixwROyI6ygo) | /s | Modifies an entity's statuses. | "get", "g": gets entity's statuses - "set", "s": adds a buff to the entity - "remove", "r": removes a status or all statuses from the entity |
 
