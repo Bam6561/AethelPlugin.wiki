@@ -20,6 +20,8 @@ Custom and modified attributes are displayed below.
 | Max Health | Adds max health without visually displaying additional heart containers. |
 | Critical Chance | Chance to deal critical damage. |
 | Critical Damage | Critical damage multiplier. |
+| Feint | Reduces target's counter chance. | 
+| Accuracy | Reduces target's dodge chance. |
 | Counter Chance | Chance to deal counter attacks. The number of counter attacks dealt is based on the defender's attack speed, at least 1, with the attack speed's whole number rounded down. The damage dealt per counterattack is based on the defender's attack damage, with no chance to deal critical damage. If the attacker dies from counter attacks, no damage is dealt to the defender. |
 | Dodge Chance | Chance to ignore damage from attacking entities or explosions. |
 | Armor Toughness | Flat damage mitigation from non-magical and non-environmental sources. Flat damage blocked is based on armor toughness divided by 2. If the damage blocked is higher than the incoming damage, then no damage is dealt to the defender. |
