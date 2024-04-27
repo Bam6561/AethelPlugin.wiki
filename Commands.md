@@ -28,7 +28,7 @@
 | [/playerstat](https://youtu.be/a3WfskhT3sE) | /stat, /ps | Views a player's statistics. | "": opens main menu - "playerName" : opens a stat menu belonging to the player - "past", "p": view past shared stats |
 | [/showitem](https://youtu.be/a3WfskhT3sE) | /show, /si | Shows an item to global chat. | "": broadcast item in main hand - "past", "p": view past shown items |
 | [/status](https://youtu.be/ixwROyI6ygo) | /s | Modifies an entity's statuses. | "get", "g": gets entity's statuses - "set", "s": adds a buff to the entity - "remove", "r": removes a status or all statuses from the entity |
-| whatsthisfeature | /wtf | Gets a key word's description. | "": gets key word categories - "keyWord": gets key word's description |
+| /whatsthisfeature | /wtf | Gets a key word's description. | "": gets key word categories - "keyWord": gets key word's description |
 
 <!-- CONTRIBUTING -->
 ## Contributing
