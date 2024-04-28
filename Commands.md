@@ -23,7 +23,7 @@
 | [/developermode](https://youtu.be/ixwROyI6ygo) | /dev, /dm | Toggles developer mode. | "": toggles mode on/off |
 | [/forge](https://youtu.be/ADSinJHZ0NY) | /f | Create and modify Forge recipes. | "": craft recipes - "edit", "e": modify recipes - "reload", "r": reloads recipe registry |
 | [/itemeditor](https://youtu.be/awlFoeD5ckg) | /iedit, /ie | Modifies item properties. | "": opens main menu |
-| /location | /loc, /l | Saves, tracks, and compares locations. | "": opens main menu - "reload", "r": reloads saved locations - “get”, “g”: gets saved locations - “save”, “s”: saves a new location - “remove”, “r”: removes a saved location - “track”, “t”: tracks a location - “compare”, “c”: compares two locations |
+| /location | /loc, /l | Saves, tracks, and compares locations. | "": opens main menu - "reload", "r": reloads saved locations - “get”, “g”: gets saved locations - “save”, “s”: saves a new location - “remove”, “rm”: removes a saved location - “track”, “t”: tracks a location - “compare”, “c”: compares two locations |
 | [/ping](https://youtu.be/ixwROyI6ygo) | /p | Responds with player's ping. | "": Returns server latency. |
 | [/playerstat](https://youtu.be/a3WfskhT3sE) | /stat, /ps | Views a player's statistics. | "": opens main menu - "playerName" : opens a stat menu belonging to the player - "past", "p": view past shared stats |
 | [/showitem](https://youtu.be/a3WfskhT3sE) | /show, /si | Shows an item to global chat. | "": broadcast item in main hand - "past", "p": view past shown items |
