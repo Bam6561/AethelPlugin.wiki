@@ -37,12 +37,12 @@ Active abilities must be bound through the character sheet menu settings first b
 |:-----------------|:------------|:----------|
 | Buff | Applies a buff. | |
 | Clear Status | Causes statuses to be removed. | Dismiss: Clears all non-damaging potion effects and statuses. - Disregard: Clears all damaging potion effects and statuses. |
-| Displacement | Causes entity movement with velocity. | Attract: Spherical shaped pull of entities towards the caster. - Drag: Omnidirectional forward-facing pull of entities towards the caster. - Repel: Spherical shaped push of entities away from the caster. - Thrust: Omnidirectional forward-facing push of entities away from the caster. |
-| Distance Damage | Causes damage at a distance. | Explode: Spherical shaped attack. - Force Sweep: Forward facing triangular arc shaped attack. - Force Wave: Omnidirectional forward-facing line-shaped attack. - Quake: Circular shaped attack. |
-| Movement | Causes movement with velocity. | Dash: Forward facing movement. - Leap: Omnidirectional forward-facing angular movement. - Spring: Upwards facing movement. - Withdraw: Backwards facing movement. |
+| Displacement | Causes entity movement with velocity. | Attract: Spherical shaped pull of entities towards the caster. - Drag: Unidirectional forward-facing pull of entities towards the caster. - Repel: Spherical shaped push of entities away from the caster. - Thrust: Unidirectional forward-facing push of entities away from the caster. |
+| Distance Damage | Causes damage at a distance. | Explode: Spherical shaped attack. - Force Sweep: Forward facing triangular arc shaped attack. - Force Wave: Unidirectional forward-facing line-shaped attack. - Quake: Circular shaped attack. |
+| Movement | Causes movement with velocity. | Dash: Forward facing movement. - Leap: Unidirectional forward-facing angular movement. - Spring: Upwards facing movement. - Withdraw: Backwards facing movement. |
 | Potion Effect | Applies a potion effect. | |
 | Shatter | Immediately consumes all stacks of Brittle from nearby enemies to deal an instance of damage. | |
-| Teleport | Causes instant movement. |  Blink: Omnidirectional forward-facing teleport. - Emerge: Omnidirectional forward-facing teleport to an entity. - Hook: Omnidirectional forward-facing caster teleport to an entity. - Projection: Omnidirectional forward facing teleport that after a delay, teleports the user back to their original location. - Switch: Omnidirectional forward-facing location switch with an entity. |
+| Teleport | Causes instant movement. |  Blink: Unidirectional forward-facing teleport. - Emerge: Unidirectional forward-facing teleport to an entity. - Hook: Unidirectional forward-facing caster teleport to an entity. - Projection: Unidirectional forward facing teleport that after a delay, teleports the user back to their original location. - Switch: Unidirectional forward-facing location switch with an entity. |
 
 **Note:** 
 - Movement-type abilities scale with ability user speed.
