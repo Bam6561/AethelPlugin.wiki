@@ -13,7 +13,7 @@
 
 <!-- ATTRIBUTES -->
 ## Abilities
-Abilities are obtained from wearing equipment.
+Abilities are obtained from wearing equipment or eating foods.
 
 Passive abilities are automatically enabled.
 
@@ -22,6 +22,7 @@ Passive abilities are automatically enabled.
 | Below Health | Activated when below certain % of health. |
 | Damage Dealt | Activated on damage dealt. The attack must be at least 75% charged to activate damage dealt passive abilities. |
 | Damage Taken | Activated when taking damage. |
+| Interval | Activated on an interval. |
 | On Kill | Activated on killing any living entity. |
 
 | Passive Abilities | Description | Sub Types |
