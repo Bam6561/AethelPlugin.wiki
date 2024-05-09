@@ -18,16 +18,17 @@ Statuses are like potion effects, except that statuses are measured in stacks th
 Cumulative: Stacks are represented together.
 | Cumulative Status | Description |
 |:------------------|:------------|
-| Bleed | Damage over time. |
-| Brittle | Can be triggered by Shatter to deal an instance of damage. |
-| Electrocute | Damage over time that spreads its remaining stacks to nearby entities upon death. |
-| Soaked | Allows and increases chain damage between entities. |
+| Batter | Reduces effective armor toughness. 1:1 |
+| Bleed | Damage over time. 1:0.2 |
+| Chill | Can be triggered by Shatter to deal an instance of damage. 1:0.5 |
+| Electrocute | Damage over time that spreads its remaining stacks to nearby entities upon death. 1:0.2 |
+| Soak | Allows and increases chain damage between entities. 1:2% |
 
 Highest Instance: Stacks are represented by their highest stack application.
 | Highest Instance Status | Description |
 |:------------------------|:------------|
-| Fracture | Reduces an entity's effective armor value in damage calculations by 1 per stack. |
-| Vulnerable | Increases damage taken by the entity by 2.5% per stack. |
+| Brittle | Reduces effective armor. 1:1 |
+| Vulnerable | Increases damage taken. 1:2.5% |
 
 <!-- CONTRIBUTING -->
 ## Contributing
