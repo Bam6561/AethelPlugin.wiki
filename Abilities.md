@@ -39,7 +39,7 @@ Active abilities must be bound through the character sheet menu settings first b
 | Buff | Applies a buff. | |
 | Clear Status | Causes statuses to be removed. | Dismiss: Clears all non-damaging potion effects and statuses. - Disregard: Clears all damaging potion effects and statuses. |
 | Displacement | Causes entity movement with velocity. | Attract: Spherical shaped pull of entities towards the caster. - Drag: Unidirectional forward-facing pull of entities towards the caster. - Repel: Spherical shaped push of entities away from the caster. - Thrust: Unidirectional forward-facing push of entities away from the caster. |
-| Distance Damage | Causes damage at a distance. | Explode: Spherical shaped attack. - Force Sweep: Forward facing triangular arc shaped attack. - Force Wave: Unidirectional forward-facing line-shaped attack. - Quake: Circular shaped attack. |
+| Distance Damage | Causes damage at a distance. | Beam: Unidirectional forward-facing line-shaped attack. - Explode: Spherical shaped attack. - Sweep: Forward facing triangular arc shaped attack. -  Quake: Circular shaped attack. |
 | Movement | Causes movement with velocity. | Dash: Forward facing movement. - Leap: Unidirectional forward-facing angular movement. - Spring: Upwards facing movement. - Withdraw: Backwards facing movement. |
 | Potion Effect | Applies a potion effect. | |
 | Shatter | Immediately consumes all stacks of Brittle from nearby enemies to deal an instance of damage. | |
