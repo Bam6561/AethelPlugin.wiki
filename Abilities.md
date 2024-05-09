@@ -42,7 +42,7 @@ Active abilities must be bound through the character sheet menu settings first b
 | Distance Damage | Causes damage at a distance. | Beam: Unidirectional forward-facing line-shaped attack. - Explode: Spherical shaped attack. - Sweep: Forward facing triangular arc shaped attack. -  Quake: Circular shaped attack. |
 | Movement | Causes movement with velocity. | Dash: Forward facing movement. - Leap: Unidirectional forward-facing angular movement. - Spring: Upwards facing movement. - Withdraw: Backwards facing movement. |
 | Potion Effect | Applies a potion effect. | |
-| Shatter | Immediately consumes all stacks of Brittle from nearby enemies to deal an instance of damage. | |
+| Shatter | Immediately consumes all stacks of Chill from nearby enemies to deal an instance of damage. | |
 | Teleport | Causes instant movement. |  Blink: Unidirectional forward-facing teleport. - Emerge: Unidirectional forward-facing teleport to an entity. - Hook: Unidirectional forward-facing caster teleport to an entity. - Projection: Unidirectional forward facing teleport that after a delay, teleports the user back to their original location. - Switch: Unidirectional forward-facing location switch with an entity. |
 
 **Note:** 
